@@ -10,7 +10,7 @@ import { getTestimonials } from '@/lib/db/queries'
 export const metadata: Metadata = {
   title: 'Testimonials',
   description: 'What business owners say after working with Mahtamun Hoque Fahim, and the story behind each project.',
-  alternates: { canonical: 'https://mahtamunhoquefahim.vercel.app/testimonials' },
+  alternates: { canonical: 'https://mahtamunfahim.vercel.app/testimonials' },
 }
 
 export const revalidate = 60

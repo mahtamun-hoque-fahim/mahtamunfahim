@@ -16,7 +16,7 @@ export const metadata: Metadata = {
   title: 'Blog',
   description: 'Writing about design, creativity, and building on the web.',
   alternates: {
-    canonical: 'https://mahtamunhoquefahim.vercel.app/blog',
+    canonical: 'https://mahtamunfahim.vercel.app/blog',
   },
 }
 

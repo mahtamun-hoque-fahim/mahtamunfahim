@@ -15,7 +15,7 @@
 | Key value      | Fully managed site (portfolio, testimonials, blog, About page) with self-hosted admin |
 | Status         | Operational                                                          |
 | Repo           | `https://github.com/mahtamun-hoque-fahim/mahtamunfahim`           |
-| Live (Vercel)  | `https://mahtamunhoquefahim.vercel.app`                              |
+| Live (Vercel)  | `https://mahtamunfahim.vercel.app`                              |
 | Live (CF)      | Cloudflare Workers via OpenNext (worker name `mahtamunfahim`). The older `mahtamunhoquefahim.pages.dev` address dates from when this was Cloudflare Pages; verify it before relying on it. |
 
 ---

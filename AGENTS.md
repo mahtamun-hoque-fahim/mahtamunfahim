@@ -61,6 +61,16 @@ npm run dev
 
 ## Session Log
 
+### 2026-12-02 (llms.txt from the live site): llms.txt and README match what is live
+- Agent: Claude Edge
+- Request (Fahim): check that the repo and the live site are in sync, crawl every live page, update `public/llms.txt` and README.
+- Sync: local `main` = `origin/main` (`79c783d`); the live HTML at `mahtamunfahim.vercel.app` has `focus-md-only` from `6e6a2db`, so it serves current `main`. The old domain `mahtamunhoquefahim.vercel.app` still serves the old personal-website (`/projects`, `/credentials`, 23 old posts).
+- Crawled (live, 13 URLs): `/`, `/portfolio` (no items, "New work is on its way"), `/testimonials` (4: Tradefigure, Elite Jersey, Genuine Study Venue, Apars Classroom), `/about`, `/blog` (7 posts, all Bengali, Oct 20 to Nov 23 2026), `/contact`, and the 7 posts.
+- `llms.txt` rewritten: every link on `mahtamunfahim.vercel.app`; business-owner positioning from Home and About; services, testimonials, the 7 live posts (the 12 old posts are not on this site and were removed); the projects kept as "Open-source and side projects (not listed on this site)", without the deprecated Formify and Memoriza, zen-mod and the "this site" entry; the "16 shipped projects listed on this site" claim removed (none are listed now).
+- README: live URL, intro (audience, audit, pages), public pages in the file tree.
+- Follow-up (Fahim: "switch now"): every `https://mahtamunhoquefahim.vercel.app` in `app/` is now `https://mahtamunfahim.vercel.app`: `metadataBase`, OpenGraph url and Person JSON-LD (`app/layout.tsx`), canonicals on about, blog, post, contact, portfolio, portfolio item and testimonials, the post author url and JSON-LD, `app/sitemap.ts`, `app/robots.ts`; PLANNER's live URL too. Emails and auth already use `NEXT_PUBLIC_APP_URL` (set in Vercel, not checked here). Kept: `_vercel.txt` and `mahtamunhoquefahim.CNAME` (the old site's domain verification for `mahtamunhoquefahim.pro.bd`).
+- Not done: portfolio is not in `llms.txt` (empty and hidden from the navbar); add it once items are published. Search Console still has the old site's property; add `mahtamunfahim.vercel.app` there and submit the new sitemap.
+
 ### 2026-10-24 (homepage on phones): no snapping, no fading, shorter steps
 - Agent: Claude Code
 - Request (from an Impeccable mobile critique, P0): turn off scroll-snap and the card dimming below `md`, and shorten the page on phones.

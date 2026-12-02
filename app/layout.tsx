@@ -37,7 +37,7 @@ const hindSiliguri = Hind_Siliguri({
 export async function generateMetadata(): Promise<Metadata> {
   const settings = await getCachedSiteSettings()
   return {
-    metadataBase: new URL('https://mahtamunhoquefahim.vercel.app'),
+    metadataBase: new URL('https://mahtamunfahim.vercel.app'),
     title: {
       default: settings.title,
       template: '%s | Mahtamun',
@@ -51,7 +51,7 @@ export async function generateMetadata(): Promise<Metadata> {
     openGraph: {
       type: 'website',
       locale: 'en_US',
-      url: 'https://mahtamunhoquefahim.vercel.app',
+      url: 'https://mahtamunfahim.vercel.app',
       siteName: 'Mahtamun Hoque Fahim',
       title: settings.ogTitle,
       description: settings.ogDescription,
@@ -87,7 +87,7 @@ export default async function RootLayout({
               '@context': 'https://schema.org',
               '@type': 'Person',
               name: 'Mahtamun Hoque Fahim',
-              url: 'https://mahtamunhoquefahim.vercel.app',
+              url: 'https://mahtamunfahim.vercel.app',
               jobTitle: settings.jobTitle,
               description: settings.description,
               ...(settings.avatarUrl ? { image: settings.avatarUrl } : {}),

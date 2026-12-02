@@ -14,7 +14,7 @@ export const metadata: Metadata = {
   title: 'About',
   description: 'The story of Mahtamun Hoque Fahim — designer, developer, and creative from Bangladesh.',
   alternates: {
-    canonical: 'https://mahtamunhoquefahim.vercel.app/about',
+    canonical: 'https://mahtamunfahim.vercel.app/about',
   },
 }
 

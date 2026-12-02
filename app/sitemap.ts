@@ -1,7 +1,7 @@
 import { MetadataRoute } from 'next'
 import { getBlogPosts, getCachedSiteSettings, getPortfolioItems, getTestimonials } from '@/lib/db/queries'
 
-const BASE_URL = 'https://mahtamunhoquefahim.vercel.app'
+const BASE_URL = 'https://mahtamunfahim.vercel.app'
 
 export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   const [settings, portfolio, testimonials] = await Promise.all([

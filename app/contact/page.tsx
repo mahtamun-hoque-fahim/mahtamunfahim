@@ -11,7 +11,7 @@ export const metadata: Metadata = {
   title: 'Contact',
   description: 'Get in touch with Mahtamun Hoque Fahim for design and development projects.',
   alternates: {
-    canonical: 'https://mahtamunhoquefahim.vercel.app/contact',
+    canonical: 'https://mahtamunfahim.vercel.app/contact',
   },
 }
 

@@ -1,8 +1,8 @@
 # Mahtamun. — Personal Website
 
-Personal website of **Mahtamun Hoque Fahim** — aspiring AI engineer, full-stack developer and UI/UX designer from Bangladesh. Public site (home, about, blog, contact) plus a private admin dashboard that edits almost everything on it.
+Website of **Mahtamun Hoque Fahim**, web designer and full-stack developer from Bangladesh, aimed at small businesses and founders (main offer: a free 30-minute website audit). Public site (home, testimonials, portfolio, about, blog, contact) plus a private admin dashboard that edits almost everything on it.
 
-Live: <https://mahtamunhoquefahim.vercel.app>
+Live: <https://mahtamunfahim.vercel.app>
 
 ---
 
@@ -192,7 +192,7 @@ command to `npx wrangler deploy`.
 
 ```
 app/
-├── page.tsx, about/, blog/ (+ [slug]/), contact/   public pages
+├── page.tsx, about/, blog/ (+ [slug]/), contact/, portfolio/ (+ [slug]/), testimonials/   public pages
 ├── layout.tsx              — root layout: fonts, metadata, ambient glow, JSON-LD
 ├── template.tsx            — route enter fade (skipped on /admin)
 ├── globals.css             — tokens, reveal/motion utilities

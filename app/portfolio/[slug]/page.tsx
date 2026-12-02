@@ -22,7 +22,7 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
   return {
     title: item.title,
     description: item.summary || undefined,
-    alternates: { canonical: `https://mahtamunhoquefahim.vercel.app/portfolio/${slug}` },
+    alternates: { canonical: `https://mahtamunfahim.vercel.app/portfolio/${slug}` },
     openGraph: {
       title: item.title,
       description: item.summary || undefined,

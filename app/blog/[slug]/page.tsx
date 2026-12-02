@@ -29,9 +29,9 @@ export async function generateMetadata({
   return {
     title: post.title,
     description: post.excerpt,
-    authors: [{ name: 'Mahtamun Hoque Fahim', url: 'https://mahtamunhoquefahim.vercel.app' }],
+    authors: [{ name: 'Mahtamun Hoque Fahim', url: 'https://mahtamunfahim.vercel.app' }],
     alternates: {
-      canonical: `https://mahtamunhoquefahim.vercel.app/blog/${slug}`,
+      canonical: `https://mahtamunfahim.vercel.app/blog/${slug}`,
     },
     openGraph: {
       title: post.title,
@@ -74,7 +74,7 @@ export default async function BlogPostPage({
             author: {
               '@type': 'Person',
               name: 'Mahtamun Hoque Fahim',
-              url: 'https://mahtamunhoquefahim.vercel.app',
+              url: 'https://mahtamunfahim.vercel.app',
               jobTitle: settings.jobTitle,
               ...(settings.avatarUrl ? { image: settings.avatarUrl } : {}),
             },

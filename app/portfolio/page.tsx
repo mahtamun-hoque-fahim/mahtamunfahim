@@ -11,7 +11,7 @@ import { getPortfolioItems } from '@/lib/db/queries'
 export const metadata: Metadata = {
   title: 'Portfolio',
   description: 'Websites and digital systems built for businesses: what each one needed, what was built, and what changed.',
-  alternates: { canonical: 'https://mahtamunhoquefahim.vercel.app/portfolio' },
+  alternates: { canonical: 'https://mahtamunfahim.vercel.app/portfolio' },
 }
 
 export const revalidate = 60
