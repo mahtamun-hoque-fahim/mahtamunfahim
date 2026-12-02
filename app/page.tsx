@@ -115,7 +115,7 @@ export default async function HomePage() {
       <SnapScroll />
       <main>
         {/* ── HERO ── */}
-        <section className="min-h-screen flex flex-col px-6 pt-32 relative overflow-hidden snap-start">
+        <section className="min-h-[min(100vh,56rem)] flex flex-col px-6 pt-32 relative overflow-hidden snap-start">
           {/* The container fills the hero's height and centres the text in it;
               it also anchors the portrait, whose bottom sits on the strip below. */}
           <div className="max-w-6xl mx-auto w-full pb-16 flex-1 relative flex flex-col justify-center">
